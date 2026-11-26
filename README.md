@@ -30,3 +30,7 @@ Estudante de **Ciência da Computação na UFES (campus Alegre-ES)**, atualmente
 - E-mail: [fabricioamaral504@gmail.com](mailto:fabricioamaral504@gmail.com)
 - LinkedIn: [fabricio-amaral-3631351ab](https://www.linkedin.com/in/fabricio-amaral-3631351ab)
 - Lattes: [Currículo Lattes](http://lattes.cnpq.br/9479634869489608)
+
+## 📊​ Estatisticas
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Fabrici01&theme=dracula&include_all_commits=true&locale=pt-br)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Fabrici01&theme=dracula&locale=pt-br)](https://github-stats-extended.vercel.app/api/top-langs?username=Fabrici01&theme=dracula)
